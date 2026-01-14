@@ -1,0 +1,83 @@
+.difficulty-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  max-width: 500px;
+  padding: 20px;
+}
+
+.difficulty-screen h2 {
+  margin: 0;
+  font-size: clamp(18px, 4vw, 24px);
+  color: #2c3e50;
+}
+
+.difficulty-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.difficulty-btn {
+  padding: 20px 30px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #4f86f7, #7dc6ff);
+  color: white;
+  font-weight: 700;
+  font-size: clamp(18px, 4vw, 22px);
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+  box-shadow: 0 4px 12px rgba(79, 134, 247, 0.3);
+}
+
+.difficulty-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(79, 134, 247, 0.4);
+}
+
+.difficulty-btn:active {
+  transform: translateY(0);
+}
+
+.difficulty-btn.easy {
+  background: linear-gradient(135deg, #27ae60, #2ecc71);
+  box-shadow: 0 4px 12px rgba(39, 174, 96, 0.3);
+}
+
+.difficulty-btn.easy:hover {
+  box-shadow: 0 6px 20px rgba(39, 174, 96, 0.4);
+}
+
+.difficulty-btn.normal {
+  background: linear-gradient(135deg, #f39c12, #e67e22);
+  box-shadow: 0 4px 12px rgba(243, 156, 18, 0.3);
+}
+
+.difficulty-btn.normal:hover {
+  box-shadow: 0 6px 20px rgba(243, 156, 18, 0.4);
+}
+
+.difficulty-btn.hard {
+  background: linear-gradient(135deg, #e74c3c, #c0392b);
+  box-shadow: 0 4px 12px rgba(231, 76, 60, 0.3);
+}
+
+.difficulty-btn.hard:hover {
+  box-shadow: 0 6px 20px rgba(231, 76, 60, 0.4);
+}
+
+/* 모바일 최적화 */
+@media (max-width: 480px) {
+  .difficulty-buttons {
+    gap: 12px;
+  }
+
+  .difficulty-btn {
+    padding: 18px 24px;
+  }
+}

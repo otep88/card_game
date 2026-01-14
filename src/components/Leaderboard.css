@@ -1,0 +1,109 @@
+.leaderboard-content {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  max-width: 500px;
+  width: 100%;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  animation: slideUp 0.3s ease;
+}
+
+.leaderboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  position: sticky;
+  top: 0;
+  background: white;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.leaderboard-header h2 {
+  margin: 0;
+  font-size: clamp(20px, 4vw, 24px);
+  color: #2c3e50;
+}
+
+.leaderboard-body {
+  min-height: 200px;
+}
+
+.no-scores {
+  text-align: center;
+  padding: 40px 20px;
+  color: #999;
+  font-size: clamp(14px, 3vw, 16px);
+}
+
+.leaderboard-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: clamp(14px, 3vw, 16px);
+}
+
+.leaderboard-table thead {
+  background: #f8f9fa;
+}
+
+.leaderboard-table th {
+  padding: 12px;
+  text-align: left;
+  font-weight: 700;
+  color: #2c3e50;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.leaderboard-table th:first-child {
+  width: 60px;
+  text-align: center;
+}
+
+.leaderboard-table th:last-child {
+  text-align: right;
+}
+
+.leaderboard-table td {
+  padding: 12px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.leaderboard-table td:first-child {
+  text-align: center;
+  font-weight: 700;
+  color: #4f86f7;
+}
+
+.leaderboard-table td:last-child {
+  text-align: right;
+  font-weight: 600;
+  color: #27ae60;
+}
+
+.leaderboard-table tbody tr:hover {
+  background: #f8f9fa;
+}
+
+.leaderboard-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* 모바일 최적화 */
+@media (max-width: 480px) {
+  .leaderboard-content {
+    padding: 16px;
+    max-height: 90vh;
+  }
+
+  .leaderboard-table {
+    font-size: 12px;
+  }
+
+  .leaderboard-table th,
+  .leaderboard-table td {
+    padding: 8px 4px;
+  }
+}

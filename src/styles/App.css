@@ -1,0 +1,28 @@
+/* 전체 레이아웃 */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 10px;
+  font-family: "Noto Sans KR", system-ui, -apple-system, sans-serif;
+  background: #f2f5f9;
+  color: #2c3e50;
+  min-height: 100vh;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 100%;
+}
+
+h1 {
+  margin: 20px 0 30px;
+  letter-spacing: 1px;
+  font-size: clamp(24px, 5vw, 32px);
+  text-align: center;
+}
